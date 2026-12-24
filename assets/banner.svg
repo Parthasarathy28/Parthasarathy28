@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Parthasarathi P, Cloud DevOps Engineer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f766e"><animate attributeName="stop-color" values="#0f766e;#2563eb;#7c3aed;#db2777;#f97316;#0f766e" dur="16s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#7c3aed"><animate attributeName="stop-color" values="#7c3aed;#db2777;#f97316;#0f766e;#2563eb;#7c3aed" dur="16s" repeatCount="indefinite"/></stop>
+</linearGradient></defs>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#fff}.n{font-size:64px;font-weight:800}.r{font-size:24px;font-weight:600;font-family:'JetBrains Mono',Consolas,monospace;opacity:0;animation:cyc 15s infinite}
+@keyframes cyc{0%{opacity:0;transform:translateY(10px)}3.0%{opacity:1;transform:none}17.0%{opacity:1;transform:none}20.0%,100%{opacity:0;transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.r{animation:none}.r:first-of-type{opacity:1}}</style>
+<rect width="1200" height="300" fill="url(#g)"/>
+<text x="600" y="118" text-anchor="middle" class="n">Parthasarathi P</text>
+<text x="600" y="168" text-anchor="middle" class="r" style="animation-delay:0s">Cloud DevOps Engineer</text><text x="600" y="168" text-anchor="middle" class="r" style="animation-delay:3s">AWS · GCP · DigitalOcean</text><text x="600" y="168" text-anchor="middle" class="r" style="animation-delay:6s">Terraform · Jenkins · Docker · Prometheus</text><text x="600" y="168" text-anchor="middle" class="r" style="animation-delay:9s">7,700+ commits this year</text><text x="600" y="168" text-anchor="middle" class="r" style="animation-delay:12s">Automate. Monitor. Improve.</text>
+<g opacity="0.5"><path fill="#0d1117" d="M0 50 C150 10 300 90 450 50 S750 10 900 50 1050 90 1200 50 C1350 10 1500 90 1650 50 S1950 10 2100 50 2250 90 2400 50 V120 H0Z"><animateTransform attributeName="transform" type="translate" from="0 190" to="-1200 190" dur="20s" repeatCount="indefinite"/></path></g><g opacity="1"><path fill="#0d1117" d="M0 60 C200 30 400 85 600 60 S1000 30 1200 60 C1400 30 1600 85 1800 60 S2200 30 2400 60 V120 H0Z"><animateTransform attributeName="transform" type="translate" from="0 200" to="-1200 200" dur="12s" repeatCount="indefinite"/></path></g>
+</svg>

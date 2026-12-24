@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Automate. Monitor. Improve.">
+<defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#26a641"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#fff;font-size:34px;font-weight:800}</style>
+<path fill="url(#f)" d="M0 40 C200 10 400 70 600 40 S1000 10 1200 40 C1400 10 1600 70 1800 40 S2200 10 2400 40 V140 H0Z"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="14s" repeatCount="indefinite"/></path>
+<text x="600" y="105" text-anchor="middle">Automate. Monitor. Improve.</text>
+</svg>
