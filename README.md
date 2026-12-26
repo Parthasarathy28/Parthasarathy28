@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Parthasarathy28&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=parthasarathi28&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views">
   <a href="https://parthasarathi-devops.vercel.app"><img src="https://img.shields.io/badge/Portfolio-parthasarathi--devops.vercel.app-238636?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/partha280496"><img src="https://img.shields.io/badge/LinkedIn-partha280496-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
